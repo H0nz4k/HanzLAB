@@ -1,0 +1,19 @@
+# Arduino / PlatformIO build output
+.pio/
+.vscode/
+build/
+dist/
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+
+# Logs
+*.log
